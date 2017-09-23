@@ -1,6 +1,6 @@
 Author: [Ambud](https://github.com/ambud)
 # What is Minuteman?
-Minuteman is an append only clustered WAL replication library that can be used to created a distributed AP (Available and Partition tolerant) database.
+Minuteman is an append only clustered WAL replication library that can be used to created a distributed AP or CP database.
 It is has leader election, replica assignment and built-in check pointing so all you need to do is plug your own single node database and make a sharding choice; Minuteman will take care of the rest for you.
 
 # Why Minuteman?
